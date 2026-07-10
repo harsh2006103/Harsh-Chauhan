@@ -118,7 +118,7 @@ function Contact() {
                       type="Email"
                       required
                       name="user_email"
-                      placeholder="Your Emil"
+                      placeholder="Your Email"
                       className="w-full bg-gray-800 text-white border border-gray-800 py-3 px-5 rounded-2xl focus:outline-none  "
                     />
                   </div>
